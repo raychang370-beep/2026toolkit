@@ -14,3 +14,19 @@ credentials.*
 # Node.js
 node_modules/
 package-lock.json
+
+
+# Google OAuth 憑證（絕不上傳）
+token.json
+client_secret_*.json
+*credentials*.json
+service_account*.json
+
+# 圖片與暫存輸出
+generated_images/
+*.png
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
